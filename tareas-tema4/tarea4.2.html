@@ -1,0 +1,61 @@
+<!--Declaración del tipo de documento: indica al navegador que use el estádar HTML5-->
+<!doctype html>
+
+<!--'lang="es"': indica el idioma de la web. 'class="no-js"': si se usa una librería como Modernize, cambiará a 'js' si JavaScript está activo-->
+<html class="no-js" lang="es">
+
+<head>
+
+  <!-- Codificación de carácteres(UTF-8 incluye tildes, 'ñ' y carácteres especiales)-->
+  <meta charset="UTF-8">
+
+  <!--Hace la web responsive: adapta el ancho y la escala a la pantalla de móviles y tablets-->
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <!--Título de la página: visible en la pantalla del navegador y en resultados de búsqueda-->
+  <title>Plantilla HTML5 Boilerplate</title>
+
+  <!--Enlace a la hoja de estilos externa princiàl (diseño, colores, fuentes)-->
+  <link rel="stylesheet" href="css/style.css">
+
+  <!--Descripción breve de la página: se muestra habitualmente bajo el título en Google-->
+  <meta name="description" content="Esto es una página web creada a partir de la última version de plantilla de HTML5 Boilerplate">
+  
+  <!--Metadatos Open Grap (OG): controlan la tarjeta que se genera al compartir en RRSS-->
+  <meta property="og:title" content="Plantilla HTML5 Boilerplate">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://ejemplo.com/">
+  <meta property="og:image" content="https://ejemplo.com/imagen-previa.jpg">
+  <meta property="og:image:alt" content="Esto es una página web creada a partir de la última version de plantilla de HTML5 Boilerplate">
+
+  <!--Iconos para el navegador (favicon)-->
+  <!--Icono clásico multiresolución para pestañas y marcadores-->
+  <link rel="icon" href="/favicon.ico" sizes="any">
+  <!--Icono en formato vertical SVG (nítido en pantallas de alta densidad y modo oscuro)-->
+  <link rel="icon" href="/icon.svg" type="image/svg+xml">
+  <!--Icono táctil cuando se añade la página a la pantalla de inicio de iOS (iPhone/iPad)-->
+  <link rel="apple-touch-icon" href="icon.png">
+
+  <!--Manifiesto de la app: conficguración técnica para Progressive Web y Apps (PWA) instalables-->
+  <link rel="manifest" href="site.webmanifest">
+
+  <!--Color temático: personaliza la barra de navegación del navegador en dispositivos móviles-->
+  <meta name="theme-color" content="#fafafa">
+
+</head>
+
+<body>
+
+  <!--Contenido visible de la página web-->
+  <h1>Página web con plantilla HTML5 Boilerplate</h1>
+  <h2>Esta página está creada a partir de la última versión de la plantilla de HTML5 Boilerplate</h2>
+  <h3>HTML5 Boilerplate v9.0.1</h3>
+
+  <p>Hello world! This is HTML5 Boilerplate.</p>
+  
+  <!--Script externo de JavaScript: se ubica al final del body para no retrasar el dibujado inicial del HTML/CSS-->
+  <script src="js/app.js"></script>
+
+</body>
+
+</html>
