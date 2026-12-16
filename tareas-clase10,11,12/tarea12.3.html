@@ -1,0 +1,102 @@
+
+<!doctype html>
+<html class="no-js" lang="es">
+
+<head>  
+  <!-- Codificación-->
+  <meta charset="utf-8">
+  <!-- Para que la web sea responsive -->
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <!-- Título para el navegador y los buscadores -->
+  <title>Módulo HTML</title>
+  <!-- Autor de la página -->
+  <meta name="author" content="Begoña García">
+  <!-- Descripción de la página para los buscadores -->
+  <meta name="description" content="Esta es la tarea 12 del módulo de HTML">
+  <!-- Palabras clave para los buscadores -->
+  <meta name="keywords" content="p, h1, h2, h3, h4, h5">
+  <!-- Favicon de la página -->
+  <link rel="icon" href="favicon.ico" type="image/x-icon">
+  <!-- Para algunos navegadores móviles -->
+  <meta name="theme-color" content="#FF6600">
+</head>
+
+<body>
+
+  <header>
+    <h1>Módulo HTML - Clase 10, 11 y 12</h1>
+    <p>
+        <a href="index.html">← Volver atrás </a>
+    </p>
+    <hr>
+  </header>
+
+  <main>
+    <h2>Rellena tu CV</h2>
+    <form action method="get">
+      <fieldset>
+        <legend>Datos personales</legend>
+        <p>
+          <label for="provincia">Provincia: </label>
+          <br>
+          <select name="provincia" id="provincia">
+            <option value="">-</option>
+            <option value="jaen">Jaén</option>
+            <option value="cordoba">Córdoba</option>
+            <option value="sevilla">Sevilla</option>
+            <option value="huelva">Huelva</option>
+            <option value="cadiz">Cádiz</option>
+            <option value="malaga">Málaga</option>
+            <option value="granada">Granada</option>
+            <option value="almeria">Almería</option>
+          </select>
+        </p>
+        <p>
+          Fecha de nacimiento
+          <br>
+          <input type="text" name="dia" size="2" maxlength="2">
+          de
+          <select name="mes" id="mes">
+            <option value="">-</option>
+            <option value="enero">Enero</option>
+            <option value="febrero">Febrero</option>
+            <option value="marzo">Marzo</option>
+            <option value="abril">Abril</option>
+            <option value="mayo">Mayo</option>
+            <option value="junio">Junio</option>
+            <option value="julio">Julio</option>
+            <option value="agosto">Agosto</option>
+            <option value="septiembre">Septiembre</option>
+            <option value="octubre">Octubre</option>
+            <option value="noviembre">Noviembre</option>
+            <option value="diciembre">Diciembre</option>
+          </select>
+          de
+          <input type="text" name="año" size="4" maxlength="4">
+        </p>
+        <p>
+          <label for="temas">Temas de interés:</label>
+          <br>
+          <select name="temasinteres" id="temas" size="5" multiple>
+            <option value>Administraación de bases de datos</option>
+            <option value>Análisis y programación</option>
+            <option value>Arquitectura</option>
+            <option value>Calidad</option>
+            <option value>ERP</option>
+            <option value>CRM</option>
+          </select>
+        </p>
+      </fieldset>
+      <p>
+        <button>Enviar</button>
+      </p>
+    </form>
+  </main>
+
+  <footer>
+    <hr>
+    &copy;2026 - Todos los derechos reservados
+  </footer>
+  
+</body>
+</html>
