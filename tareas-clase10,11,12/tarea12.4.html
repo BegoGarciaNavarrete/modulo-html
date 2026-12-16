@@ -1,0 +1,102 @@
+
+<!doctype html>
+<html class="no-js" lang="es">
+
+<head>  
+  <!-- Codificación-->
+  <meta charset="utf-8">
+  <!-- Para que la web sea responsive -->
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <!-- Título para el navegador y los buscadores -->
+  <title>Módulo HTML</title>
+  <!-- Autor de la página -->
+  <meta name="author" content="Begoña García">
+  <!-- Descripción de la página para los buscadores -->
+  <meta name="description" content="Esta es la tarea 12 del módulo de HTML">
+  <!-- Palabras clave para los buscadores -->
+  <meta name="keywords" content="p, h1, h2, h3, h4, h5">
+  <!-- Favicon de la página -->
+  <link rel="icon" href="favicon.ico" type="image/x-icon">
+  <!-- Para algunos navegadores móviles -->
+  <meta name="theme-color" content="#FF6600">
+</head>
+
+<body>
+
+  <header>
+    <h1>Módulo HTML - Clase 10, 11 y 12</h1>
+    <p>
+        <a href="index.html">← Volver atrás </a>
+    </p>
+    <hr>
+  </header>
+
+  <main>
+    <h2>Información sobre producto</h2>
+    <form action method="get">
+      <fieldset>
+        <legend>Datos básicos</legend>
+        <p>
+        <label for="name">Nombre </label>
+        <br>
+        <input type="text" name="nombre" id="name">
+      </p>
+      <p>
+        <label for="descripcion">Descripción</label>
+        <br>
+        <textarea name="descripcion" id="descripcion" cols="50" rows="5"></textarea>
+      </p>
+      <p>
+        <label for="foto">Foto</label>
+        <br>
+        <input type="file" name="foto" id="foto">
+      </p>
+      <p>
+        <input type="checkbox" name="contador" id="contador">
+        <label for="contador">Añadir contador de visitas</label>
+      </p>
+      </fieldset>
+      <fieldset>
+        <legend>Datos económicos</legend>
+        <p>
+          <label for="precio">Precio:</label>
+          <input type="number" name="precio" id="precio" step=".5">
+          €
+          <label for="impuestos">Impuestos</label>
+          <select name="impuestos" id="impuestos">
+            <option value="">-</option>
+            <option value="4">4%</option>
+            <option value="7">7%</option>
+            <option value="16">16%</option>
+            <option value="25">25%</option>
+          </select>
+         </p>
+         <div>
+          Promoción
+          <p>
+            <input type="radio" name="promo" value="" id="ninguno">
+            <label for="ninguno">Ninguno</label>
+          </p>
+          <p>
+            <input type="radio" name="promo" value="gratis" id="gratis">
+            <label for="gratis">Transporte gratuito</label>
+          </p>
+          <p>
+            <input type="radio" name="promo" value="descuento" id="descuento">
+            <label for="descuento">Descuento del 5%</label>
+          </p>
+         </div>
+      </fieldset>
+      <p>
+        <button>Enviar</button>
+      </p>
+    </form>
+  </main>
+
+  <footer>
+    <hr>
+    &copy;2026 - Todos los derechos reservados
+  </footer>
+  
+</body>
+</html>
