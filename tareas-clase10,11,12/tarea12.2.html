@@ -1,0 +1,85 @@
+
+<!doctype html>
+<html class="no-js" lang="es">
+
+<head>  
+  <!-- Codificación-->
+  <meta charset="utf-8">
+  <!-- Para que la web sea responsive -->
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <!-- Título para el navegador y los buscadores -->
+  <title>Módulo HTML</title>
+  <!-- Autor de la página -->
+  <meta name="author" content="Begoña García">
+  <!-- Descripción de la página para los buscadores -->
+  <meta name="description" content="Esta es la tarea 12 del módulo de HTML">
+  <!-- Palabras clave para los buscadores -->
+  <meta name="keywords" content="p, h1, h2, h3, h4, h5">
+  <!-- Favicon de la página -->
+  <link rel="icon" href="favicon.ico" type="image/x-icon">
+  <!-- Para algunos navegadores móviles -->
+  <meta name="theme-color" content="#FF6600">
+</head>
+
+<body>
+
+  <header>
+    <h1>Módulo HTML - Clase 10, 11 y 12</h1>
+    <p>
+        <a href="index.html">← Volver atrás </a>
+    </p>
+    <hr>
+  </header>
+
+  <main>
+    <h2>Formulario estructurado</h2>
+    <form action method="get">
+      <fieldset>
+        <legend>Datos personales</legend>
+        <p>
+          <label for="name">Nombre: </label>
+          <br>
+          <input type="text" name="nombre" id="name" maxlength="50">
+        </p>
+        <p>
+          <label for="lastname">Apellidos:</label>
+          <br>
+          <input type="text" name="apellidos" id="lastname" maxlength="50">
+        </p>
+        <p>
+          <laber for="dni">DNI (Con letra)</laber>
+          <br>
+          <input type="text" name="dni" id="dni" maxlength="9" size="9">
+        </p>
+      </fieldset>
+      <fieldset>
+        <legend>Datos de conexión</legend>
+        <p>
+          <label for="usssername">Nombre de usuario</label>
+          <br>
+          <input type="text" name="usuario" id="ussername">
+        </p>
+        <p>
+          <label for="password1">Contraseña</label>
+          <br>
+          <input type="password" name="contraseña1" id="password1">
+        </p>
+        <p>
+          <label for="password2">Repite la contraseña</label>
+          <br>
+          <input type="password" name="contraseña2" id="password2">
+        </p>
+      </fieldset>
+      <p>
+        <button>Enviar</button>
+      </p>
+    </form>
+  </main>
+
+  <footer>
+    <hr>
+    &copy;2026 - Todos los derechos reservados
+  </footer>
+  
+</body>
+</html>
