@@ -1,0 +1,95 @@
+<!doctype html>
+<html class="no-js" lang="es">
+
+<head>  
+  <!-- Codificación-->
+  <meta charset="utf-8">
+  <!-- Para que la web sea responsive -->
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <!-- Título para el navegador y los buscadores -->
+  <title>Módulo HTML</title>
+  <!-- Autor de la página -->
+  <meta name="author" content="Begoña García">
+  <!-- Descripción de la página para los buscadores -->
+  <meta name="description" content="Esta es la tarea 9 del módulo de HTML">
+  <!-- Palabras clave para los buscadores -->
+  <meta name="keywords" content="p, h1, h2, h3, h4, h5">
+  <!-- Favicon de la página -->
+  <link rel="icon" href="favicon.ico" type="image/x-icon">
+  <!-- Para algunos navegadores móviles -->
+  <meta name="theme-color" content="#FF6600">
+</head>
+
+<body>
+
+  <header>
+    <h1>Módulo HTML - Clase 10, 11 y 12</h1>
+    <p>
+        <a href="index.html">← Volver atrás </a>
+    </p>
+    <hr>
+  </header>
+
+  <main>
+    <h2>Formulario de Registro - Mi web</h2>
+    <form action method="get">
+      <p>
+        <label for="name">Nombre: </label>
+        <input type="text" name="nombre" id="name" maxlength="50">
+      </p>
+      <p>
+        <label for="lastname">Apellidos:</label>
+        <input type="text" name="apellidos" id="lastname" maxlength="50">
+      </p>
+      <p>
+        Indique su sexo:
+        <br>
+        <input type="radio" name="sexo" value="h" id="man">
+        <label for="man">Hombre</label>
+        <br>
+        <input type="radio" name="sexo" value="m" id="woman">
+        <label for="woman">Mujer</label>
+      </p>
+      <p>
+        <label for="email">Email:</label>
+        <input type="email" name="email" id="email">
+      </p>
+      <p>
+        <label for="poblacion">Población:</label>
+        <select name="poblacion" id="poblacion">
+          <option values="">-</option>
+          <option values="alicante">Alicante</option>
+          <option values="madrid">Madrid</option>
+          <option values="sevilla">Sevilla</option>
+          <option values="valencia">Valencia</option>
+        </select>
+      </p>
+      <p>
+        <label for="description">Descripción:</label>
+        <br>
+        <textarea name="descripcion" id="description" cols="50" rows="10" placeholder="Escribe aquí el contenido de tu consulta"></textarea>
+      </p>
+      <p>
+        <input type="checkbox" name="noticias" id="news" checked>
+        <label for="news">Deseo recibir información sobre novedades y ofertas</label>
+      </p>
+      <p>
+        <input type="checkbox" name="privacidad" id="privacy" required>
+        <label for="privacy">He leído y acepto la política de privacidad</label> 
+      </p>
+      <p>
+        <button>Enviar</button>
+      </p>
+    </form>
+
+
+  </main>
+
+  <footer>
+    <hr>
+    &copy;2026 - Todos los derechos reservados
+  </footer>
+  
+</body>
+
+</html>
